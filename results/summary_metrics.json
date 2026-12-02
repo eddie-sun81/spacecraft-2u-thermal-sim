@@ -1,0 +1,197 @@
+{
+  "requirements": {
+    "T_max_C": 65.0,
+    "T_min_C": -10.0
+  },
+  "assumptions": {
+    "eps_bol": 0.88,
+    "eps_eol": 0.84,
+    "alpha_bol": 0.2,
+    "alpha_eol": 0.32,
+    "h_c_dry": 1500.0,
+    "h_c_tim": 8000.0,
+    "k_al": 167.0,
+    "k_heatpipe_eff": 2500.0,
+    "A_rad_m2": 0.07,
+    "A_wall_m2": 0.04,
+    "n_orbits": 5,
+    "n_mc": 200,
+    "mc_seed": 20260101
+  },
+  "configs": {
+    "1 Baseline": {
+      "config": "1 Baseline",
+      "h_c": 1500.0,
+      "k_bus": 167.0,
+      "eps_rad": 0.2,
+      "alpha_rad": 0.3,
+      "peak_junction_C": 126.08867266319993,
+      "min_junction_C": 63.775276012753466,
+      "peak_radiator_C": 93.19448139345917,
+      "min_radiator_C": 47.5565321113437,
+      "peak_battery_C": 93.24081129300492,
+      "min_battery_C": 54.29774661039761,
+      "convergence_dpeak_K": 0.00809398118730087,
+      "energy_residual_rel": 9.652159308066214e-16,
+      "hot_margin_C": -61.08867266319993,
+      "cold_margin_C": 73.77527601275347,
+      "peak_reduction_vs_baseline_K": 0.0,
+      "peak_reduction_vs_baseline_pct": 0.0
+    },
+    "2 High-eps coating": {
+      "config": "2 High-eps coating",
+      "h_c": 1500.0,
+      "k_bus": 167.0,
+      "eps_rad": 0.88,
+      "alpha_rad": 0.2,
+      "peak_junction_C": 69.51053543126494,
+      "min_junction_C": 12.412362033946465,
+      "peak_radiator_C": 34.467027201137,
+      "min_radiator_C": -3.6601181798994844,
+      "peak_battery_C": 36.70636320300861,
+      "min_battery_C": 3.039638912221278,
+      "convergence_dpeak_K": 0.0005741143880300115,
+      "energy_residual_rel": 2.7754870584488707e-16,
+      "hot_margin_C": -4.510535431264941,
+      "cold_margin_C": 22.412362033946465,
+      "peak_reduction_vs_baseline_K": 56.57813723193499,
+      "peak_reduction_vs_baseline_pct": 44.87170499689764
+    },
+    "3 TIM + torqued joint": {
+      "config": "3 TIM + torqued joint",
+      "h_c": 8000.0,
+      "k_bus": 167.0,
+      "eps_rad": 0.2,
+      "alpha_rad": 0.3,
+      "peak_junction_C": 115.61317127659197,
+      "min_junction_C": 57.91531969443645,
+      "peak_radiator_C": 93.41245119843188,
+      "min_radiator_C": 47.01471989769567,
+      "peak_battery_C": 93.47348598284924,
+      "min_battery_C": 53.815101472664196,
+      "convergence_dpeak_K": 0.006798364456699346,
+      "energy_residual_rel": 2.3278737154747813e-15,
+      "hot_margin_C": -50.61317127659197,
+      "cold_margin_C": 67.91531969443645,
+      "peak_reduction_vs_baseline_K": 10.47550138660796,
+      "peak_reduction_vs_baseline_pct": 8.308043193213283
+    },
+    "4 Full flight": {
+      "config": "4 Full flight",
+      "h_c": 8000.0,
+      "k_bus": 2500.0,
+      "eps_rad": 0.88,
+      "alpha_rad": 0.2,
+      "peak_junction_C": 50.25216873078557,
+      "min_junction_C": 1.7254156630643251,
+      "peak_radiator_C": 34.89377513347347,
+      "min_radiator_C": -4.793029960405761,
+      "peak_battery_C": 37.19006704804042,
+      "min_battery_C": 1.9709137505489025,
+      "convergence_dpeak_K": 0.0004794564995904693,
+      "energy_residual_rel": 2.7754870584488688e-17,
+      "hot_margin_C": 14.74783126921443,
+      "cold_margin_C": 11.725415663064325,
+      "peak_reduction_vs_baseline_K": 75.83650393241436,
+      "peak_reduction_vs_baseline_pct": 60.145374148702494
+    }
+  },
+  "monte_carlo": {
+    "n": 200,
+    "hot_mean_C": 54.40497730029506,
+    "hot_p95_C": 61.22467161784327,
+    "hot_max_C": 63.94470867470676,
+    "cold_p05_C": 0.45491417630211123,
+    "cold_min_C": -0.4388123751060675,
+    "hot_p95_margin_C": 3.7753283821567294,
+    "cold_p05_margin_C": 10.454914176302111,
+    "frac_runs_over_65C_pct": 0.0,
+    "frac_runs_under_m10C_pct": 0.0
+  },
+  "tornado": [
+    {
+      "parameter": "Peak power (+/-10 %)",
+      "T_high_case_C": 55.69564231402603,
+      "T_low_case_C": 44.660314605984524,
+      "nominal_C": 50.25216873078557,
+      "swing_K": 11.035327708041507
+    },
+    {
+      "parameter": "Absorptivity alpha (0.20-0.32)",
+      "T_high_case_C": 57.26080241890696,
+      "T_low_case_C": 50.25216873078557,
+      "nominal_C": 50.25216873078557,
+      "swing_K": 7.008633688121392
+    },
+    {
+      "parameter": "Contact conductance h_c (4000-14000 W/m\u00b2\u00b7K)",
+      "T_high_case_C": 52.729674368845906,
+      "T_low_case_C": 49.189349027532444,
+      "nominal_C": 50.25216873078557,
+      "swing_K": 3.540325341313462
+    },
+    {
+      "parameter": "Emissivity eps (0.84-0.88)",
+      "T_high_case_C": 52.1385919905988,
+      "T_low_case_C": 50.25216873078557,
+      "nominal_C": 50.25216873078557,
+      "swing_K": 1.8864232598132276
+    }
+  ],
+  "flight_flows_W": {
+    "1->2": 2.445876543088526,
+    "1->3": 16.509679531793147,
+    "2->3": 2.4458808317370577,
+    "3->4": 18.955562436070522,
+    "4->5": 18.95556270930947,
+    "5->6": 18.95556578334379,
+    "6->7": 15.95093431029691,
+    "6->8": -1.0000079012199141,
+    "rad_wall": 13.471979869119426,
+    "rad_radiator": 25.365192087951748
+  },
+  "flight_energy_balance_W": {
+    "fpga_avg_W": 18.955555555555556,
+    "battery_W": 1.0,
+    "env_wall_W": 9.46732888888889,
+    "env_radiator_W": 9.414250222222224,
+    "total_in_W": 38.83713466666667,
+    "total_radiated_W": 38.83717195707118
+  },
+  "flight_node_orbit_extremes_C": {
+    "FPGA Junction": [
+      1.7254156630643251,
+      50.25216873078557
+    ],
+    "PCB": [
+      1.1572946103947288,
+      46.013842446475735
+    ],
+    "Thermal Spreader": [
+      -0.8530690958560285,
+      43.066915302897996
+    ],
+    "Bolted TIM Interface": [
+      -2.1654707621293596,
+      40.03053501916668
+    ],
+    "Heat-Pipe / Cond. Bus": [
+      -3.2694942336717645,
+      37.50311248369013
+    ],
+    "Chassis Wall": [
+      -3.5816774335086166,
+      36.864315480876144
+    ],
+    "Radiator Plate": [
+      -4.793029960405761,
+      34.89377513347347
+    ],
+    "Battery Bay": [
+      1.9709137505489025,
+      37.19006704804042
+    ]
+  },
+  "max_energy_residual_rel": 2.3278737154747813e-15,
+  "max_convergence_dpeak_K": 0.00809398118730087
+}

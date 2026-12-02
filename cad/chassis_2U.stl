@@ -1,0 +1,170 @@
+solid chassis_2U
+ facet normal 0.000000 0.000000 -1.000000
+  outer loop
+   vertex 0.0000 0.0000 0.0000
+   vertex 100.0000 100.0000 0.0000
+   vertex 100.0000 0.0000 0.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 -1.000000
+  outer loop
+   vertex 0.0000 0.0000 0.0000
+   vertex 0.0000 100.0000 0.0000
+   vertex 100.0000 100.0000 0.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 1.000000
+  outer loop
+   vertex 0.0000 0.0000 227.0000
+   vertex 100.0000 0.0000 227.0000
+   vertex 100.0000 100.0000 227.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 1.000000
+  outer loop
+   vertex 0.0000 0.0000 227.0000
+   vertex 100.0000 100.0000 227.0000
+   vertex 0.0000 100.0000 227.0000
+  endloop
+ endfacet
+ facet normal 0.000000 -1.000000 0.000000
+  outer loop
+   vertex 0.0000 0.0000 0.0000
+   vertex 100.0000 0.0000 0.0000
+   vertex 100.0000 0.0000 227.0000
+  endloop
+ endfacet
+ facet normal 0.000000 -1.000000 0.000000
+  outer loop
+   vertex 0.0000 0.0000 0.0000
+   vertex 100.0000 0.0000 227.0000
+   vertex 0.0000 0.0000 227.0000
+  endloop
+ endfacet
+ facet normal 0.000000 1.000000 0.000000
+  outer loop
+   vertex 100.0000 100.0000 0.0000
+   vertex 0.0000 100.0000 0.0000
+   vertex 0.0000 100.0000 227.0000
+  endloop
+ endfacet
+ facet normal 0.000000 1.000000 -0.000000
+  outer loop
+   vertex 100.0000 100.0000 0.0000
+   vertex 0.0000 100.0000 227.0000
+   vertex 100.0000 100.0000 227.0000
+  endloop
+ endfacet
+ facet normal 1.000000 0.000000 0.000000
+  outer loop
+   vertex 100.0000 0.0000 0.0000
+   vertex 100.0000 100.0000 0.0000
+   vertex 100.0000 100.0000 227.0000
+  endloop
+ endfacet
+ facet normal 1.000000 0.000000 0.000000
+  outer loop
+   vertex 100.0000 0.0000 0.0000
+   vertex 100.0000 100.0000 227.0000
+   vertex 100.0000 0.0000 227.0000
+  endloop
+ endfacet
+ facet normal -1.000000 0.000000 0.000000
+  outer loop
+   vertex 0.0000 100.0000 0.0000
+   vertex 0.0000 0.0000 0.0000
+   vertex 0.0000 0.0000 227.0000
+  endloop
+ endfacet
+ facet normal -1.000000 0.000000 0.000000
+  outer loop
+   vertex 0.0000 100.0000 0.0000
+   vertex 0.0000 0.0000 227.0000
+   vertex 0.0000 100.0000 227.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 -1.000000
+  outer loop
+   vertex 100.0000 5.0000 10.0000
+   vertex 103.0000 95.0000 10.0000
+   vertex 103.0000 5.0000 10.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 -1.000000
+  outer loop
+   vertex 100.0000 5.0000 10.0000
+   vertex 100.0000 95.0000 10.0000
+   vertex 103.0000 95.0000 10.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 1.000000
+  outer loop
+   vertex 100.0000 5.0000 217.0000
+   vertex 103.0000 5.0000 217.0000
+   vertex 103.0000 95.0000 217.0000
+  endloop
+ endfacet
+ facet normal 0.000000 0.000000 1.000000
+  outer loop
+   vertex 100.0000 5.0000 217.0000
+   vertex 103.0000 95.0000 217.0000
+   vertex 100.0000 95.0000 217.0000
+  endloop
+ endfacet
+ facet normal 0.000000 -1.000000 0.000000
+  outer loop
+   vertex 100.0000 5.0000 10.0000
+   vertex 103.0000 5.0000 10.0000
+   vertex 103.0000 5.0000 217.0000
+  endloop
+ endfacet
+ facet normal 0.000000 -1.000000 0.000000
+  outer loop
+   vertex 100.0000 5.0000 10.0000
+   vertex 103.0000 5.0000 217.0000
+   vertex 100.0000 5.0000 217.0000
+  endloop
+ endfacet
+ facet normal 0.000000 1.000000 0.000000
+  outer loop
+   vertex 103.0000 95.0000 10.0000
+   vertex 100.0000 95.0000 10.0000
+   vertex 100.0000 95.0000 217.0000
+  endloop
+ endfacet
+ facet normal 0.000000 1.000000 -0.000000
+  outer loop
+   vertex 103.0000 95.0000 10.0000
+   vertex 100.0000 95.0000 217.0000
+   vertex 103.0000 95.0000 217.0000
+  endloop
+ endfacet
+ facet normal 1.000000 0.000000 0.000000
+  outer loop
+   vertex 103.0000 5.0000 10.0000
+   vertex 103.0000 95.0000 10.0000
+   vertex 103.0000 95.0000 217.0000
+  endloop
+ endfacet
+ facet normal 1.000000 0.000000 0.000000
+  outer loop
+   vertex 103.0000 5.0000 10.0000
+   vertex 103.0000 95.0000 217.0000
+   vertex 103.0000 5.0000 217.0000
+  endloop
+ endfacet
+ facet normal -1.000000 0.000000 0.000000
+  outer loop
+   vertex 100.0000 95.0000 10.0000
+   vertex 100.0000 5.0000 10.0000
+   vertex 100.0000 5.0000 217.0000
+  endloop
+ endfacet
+ facet normal -1.000000 0.000000 0.000000
+  outer loop
+   vertex 100.0000 95.0000 10.0000
+   vertex 100.0000 5.0000 217.0000
+   vertex 100.0000 95.0000 217.0000
+  endloop
+ endfacet
+endsolid chassis_2U
